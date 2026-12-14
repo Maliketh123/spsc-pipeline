@@ -2,3 +2,11 @@ data
 *.o
 a.out
 build/
+.DS_Store
+*.dSYM/
+# binaries built from the commands in README.md
+test_queue
+test_locked_queue
+test_spsc_queue
+test_*_tsan
+bench_queues
